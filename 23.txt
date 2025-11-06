@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>花蓮旅遊導覽</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-b from-white to-slate-50 min-h-screen p-6">
+  <div class="max-w-5xl mx-auto">
+    <header class="mb-6 text-center">
+      <h1 class="text-3xl font-extrabold mb-1">花蓮旅遊導覽 · 7 個必訪景點</h1>
+      <p class="text-sm text-slate-600">探索花蓮的自然美景與在地美食</p>
+    </header>
+
+    <main class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- 1 太魯閣 -->
+      <article class="bg-white rounded-2xl shadow p-4 flex gap-4">
+        <div class="w-32 h-28 rounded-xl overflow-hidden flex-shrink-0">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60" alt="太魯閣國家公園" class="w-full h-full object-cover">
+        </div>
+        <div>
+          <h2 class="font-semibold text-lg">太魯閣國家公園 <span class="text-sm text-slate-400">Taroko National Park</span></h2>
+          <p class="text-sm text-slate-600 mt-1">峽谷、大理石岩壁、步道</p>
+          <p class="text-sm mt-2">以壯麗的峽谷與大理石岩壁著稱。推薦步道：砂卡礑、燕子口、白楊步道。</p>
+          <p class="text-xs mt-2 text-slate-700">推薦美食：原住民風味餐、山豬肉、竹筒飯</p>
+        </div>
+      </article>
+
+      <!-- 2 七星潭 -->
+      <article class="bg-white rounded-2xl shadow p-4 flex gap-4">
+        <div class="w-32 h-28 rounded-xl overflow-hidden flex-shrink-0">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60" alt="七星潭" class="w-full h-full object-cover">
+        </div>
+        <div>
+          <h2 class="font-semibold text-lg">七星潭海岸 <span class="text-sm text-slate-400">Qixingtan Beach</span></h2>
+          <p class="text-sm text-slate-600 mt-1">太平洋海景、石灘、看日出</p>
+          <p class="text-sm mt-2">弧形石灘與太平洋相映，是看日出與放風箏的熱門地點。</p>
+          <p class="text-xs mt-2 text-slate-700">推薦美食：炸飛魚、鹽酥花枝、海景咖啡</p>
+        </div>
+      </article>
+
+      <!-- 3 文創園區 -->
+      <article class="bg-white rounded-2xl shadow p-4 flex gap-4">
+        <div class="w-32 h-28 rounded-xl overflow-hidden flex-shrink-0">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=60" alt="花蓮文創園區" class="w-full h-full object-cover">
+        </div>
+        <div>
+          <h2 class="font-semibold text-lg">花蓮文創園區 <span class="text-sm text-slate-400">Hualien Cultural & Creative Park</span></h2>
+          <p class="text-sm text-slate-600 mt-1">舊酒廠文創、展覽市集</p>
+          <p class="text-sm mt-2">由舊酒廠改建而成，融合藝術、設計與地方文化。</p>
+          <p class="text-xs mt-2 text-slate-700">推薦美食：手作甜點、創意小吃、文創咖啡館</p>
+        </div>
+      </article>
+
+      <!-- 4 雲山水 -->
+      <article class="bg-white rounded-2xl shadow p-4 flex gap-4">
+        <div class="w-32 h-28 rounded-xl overflow-hidden flex-shrink-0">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="雲山水夢幻湖" class="w-full h-full object-cover">
+        </div>
+        <div>
+          <h2 class="font-semibold text-lg">雲山水夢幻湖 <span class="text-sm text-slate-400">Yunshanshui Dream Lake</span></h2>
+          <p class="text-sm text-slate-600 mt-1">湖光山色、落羽松倒影</p>
+          <p class="text-sm mt-2">湖面倒映山景與樹影，秋冬的落羽松尤為夢幻。</p>
+          <p class="text-xs mt-2 text-slate-700">推薦美食：湖畔咖啡、田媽媽風味餐、地瓜料理</p>
+        </div>
+      </article>
+
+      <!-- 5 瑞穗牧場 -->
+      <article class="bg-white rounded-2xl shadow p-4 flex gap-4">
+        <div class="w-32 h-28 rounded-xl overflow-hidden flex-shrink-0">
+          <img src="https://images.unsplash.com/photo-1503276195122-0c1f5d5a5a7c?auto=format&fit=crop&w=800&q=60" alt="瑞穗牧場" class="w-full h-full object-cover">
+        </div>
+        <div>
+          <h2 class="font-semibold text-lg">瑞穗牧場 <span class="text-sm text-slate-400">Ruisui Ranch</span></h2>
+          <p class="text-sm text-slate-600 mt-1">親子牧場、鮮奶冰淇淋</p>
+          <p class="text-sm mt-2">可體驗餵牛與喝鮮奶，牧場景色怡人，適合全家出遊。</p>
+          <p class="text-xs mt-2 text-slate-700">推薦美食：鮮乳冰淇淋、鮮奶咖啡、牧場小吃</p>
+        </div>
+      </article>
+
+      <!-- 6 東大門夜市 -->
+      <article class="bg-white rounded-2xl shadow p-4 flex gap-4">
+        <div class="w-32 h-28 rounded-xl overflow-hidden flex-shrink-0">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=60" alt="東大門夜市" class="w-full h-full object-cover">
+        </div>
+        <div>
+          <h2 class="font-semibold text-lg">東大門夜市 <span class="text-sm text-slate-400">Dongdamen Night Market</span></h2>
+          <p class="text-sm text-slate-600 mt-1">花蓮最大夜市、原住民美食</p>
+          <p class="text-sm mt-2">集合四大區美食，原住民烤肉、台式小吃與創意甜點一次滿足。</p>
+          <p class="text-xs mt-2 text-slate-700">推薦美食：炭烤玉米、原住民烤肉、公正包子</p>
+        </div>
+      </article>
+
+      <!-- 7 清水斷崖 -->
+      <article class="bg-white rounded-2xl shadow p-4 flex gap-4">
+        <div class="w-32 h-28 rounded-xl overflow-hidden flex-shrink-0">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60" alt="清水斷崖" class="w-full h-full object-cover">
+        </div>
+        <div>
+          <h2 class="font-semibold text-lg">清水斷崖 <span class="text-sm text-slate-400">Qingshui Cliffs</span></h2>
+          <p class="text-sm text-slate-600 mt-1">懸崖直面太平洋、壯觀海景</p>
+          <p class="text-sm mt-2">峭壁直落太平洋，是台灣八景之一，觀景平台可賞海天一線。</p>
+          <p class="text-xs mt-2 text-slate-700">推薦美食：海景咖啡、漁港海鮮、海膽飯</p>
+        </div>
+      </article>
+    </main>
+
+    <footer class="mt-10 text-center text-sm text-slate-500">
+      © 2025 花蓮旅遊導覽｜設計：ChatGPT GPT-5
+    </footer>
+  </div>
+</body>
+</html>
+index.html
+目前顯示的是「index.html」。
